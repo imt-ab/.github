@@ -48,4 +48,4 @@ This organization values:
 
 For questions regarding contribution scope or collaboration, use the contact channel provided on:
 
-[https://imtab.net](https://imtab.net/en/kontakt/)
+[https://imtab.net/#contact](https://imtab.net/#contact)
