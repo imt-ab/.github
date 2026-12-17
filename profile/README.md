@@ -1,56 +1,20 @@
 # IMT AB
 
-IMT AB is a Swedish architecture-led technology consultancy focused on making AI work in practice.
+IMT AB is an architecture-led technical specialist consultancy with Secure AI Architecture as its primary focus.
 
-We publish frameworks, methods, and technical reference material for architecture-led software development, cloud and AI integration, cybersecurity, and real-time systems.
+IMT AB focuses on the architectural questions that arise when AI systems gain real access to data, identities, integrations and tools.
 
-## Focus areas
+## Architecture & Engineering
 
-### Practical AI Enablement
-Methods and technical support for introducing AI where it creates measurable value in real operational and software environments.
+Architecture & Engineering is the technical core. Relevant technical work examines system boundaries, dependencies, permissions, traceability and controls. Cloud, software engineering, automation and security support that architecture.
 
-### Architecture Intelligence
-Frameworks for understanding, structuring, and evolving complex software landscapes with clear boundaries and long-term maintainability.
+## Technical references
 
-### SpecOps AI
-Specification-driven AI-assisted development within explicit architectural constraints.
+This organisation provides technical reference material on system boundaries, specification-driven engineering, AI integration and architecture.
 
-### Unity Clean Architecture
-Architectural models and implementation patterns for maintainable Unity-based and real-time systems.
-
-### Cloud, Security, and Integration
-Reference material for controlled cloud adoption, secure integration, and architecture-led platform evolution.
-
-## What you will find here
-
-This organization is used to share:
-
-- frameworks
-- reference architectures
-- sample implementations
-- reusable templates
-- technical documentation
-- method support material
-
-## Core principles
-
-Our work is guided by a small set of engineering principles:
-
-- architecture before tooling
-- AI where it creates real operational value
-- clear boundaries and responsibilities
-- traceability over hype
-- controlled evolution of systems
-- practical implementation over abstraction for its own sake
-
-## Positioning
-
-Architecture-led methods and frameworks for making AI work in practice.
+The public [SpecOps/Unity reference implementation](https://github.com/imt-ab/specops-unity-reference-implementation) is one concrete engineering reference for architecture constraints and controlled AI-assisted development in Unity.
 
 ## Website
 
-[imtab.net](https://imtab.net/en/)
-
-## Contact
-
-For technical dialogue, collaboration, or questions about the material published here, contact IMT AB via the website.
+- [Company information](https://imtab.net/)
+- [Technical references](https://imtab.net/references/)
